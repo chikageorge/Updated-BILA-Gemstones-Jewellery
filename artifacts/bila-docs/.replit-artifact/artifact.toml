@@ -1,0 +1,27 @@
+kind = "data-app"
+previewPath = "/"
+title = "BILA Plugin Documentation"
+version = "1.0.0"
+id = "artifacts/bila-docs"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 21173
+
+[services.development]
+run = "pnpm --filter @workspace/bila-docs run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/bila-docs", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/bila-docs/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21173"
+BASE_PATH = "/"

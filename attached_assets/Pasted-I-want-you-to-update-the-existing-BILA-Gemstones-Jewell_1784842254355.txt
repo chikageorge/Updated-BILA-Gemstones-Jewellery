@@ -1,0 +1,431 @@
+I want you to update the existing BILA Gemstones & Jewellery WordPress plugin/project.
+
+IMPORTANT:
+Before making any changes, thoroughly inspect the existing codebase, plugin architecture, database/settings structure, WordPress admin pages, frontend templates, CSS, JavaScript, and existing documentation. Do NOT rebuild or replace functionality that already exists.
+
+I will upload a transparent PNG version of the official BILA logo to this Replit project. Use the uploaded transparent logo as the source asset for the animated splash/intro screen.
+
+PROJECT BRAND:
+BILA Gemstones & Jewellery
+Luxury bespoke gemstone and jewellery brand.
+Brand positioning: Premium, elegant, sophisticated, exclusive, timeless, African luxury.
+
+PRIMARY TASK:
+Improve and finalize the BILA animated logo splash/intro experience using the transparent BILA logo that I upload.
+
+The animation should be extremely professional and luxurious, suitable for a premium international gemstone and jewellery company.
+
+==================================================
+1. TRANSPARENT LOGO ASSET
+==================================================
+
+I will upload the transparent BILA logo image.
+
+Use the uploaded logo as the actual animation asset.
+
+Do NOT recreate, redraw, regenerate, or alter the logo artwork.
+
+Preserve:
+- BILA logo design
+- Gold lettering
+- Blue gemstone
+- Decorative gold elements
+- All existing logo text
+- Original proportions
+- Original colors
+
+The logo should remain transparent and should display correctly over the animation background.
+
+The system should allow the administrator to change the splash logo from the WordPress admin panel using the WordPress Media Library.
+
+If a splash logo has already been configured in the existing plugin, preserve compatibility with the existing setting.
+
+==================================================
+2. LUXURY SPLASH / INTRO ANIMATION
+==================================================
+
+Create a beautiful cinematic luxury animation using the transparent BILA logo.
+
+The animation should feel like the opening of a premium luxury jewellery brand.
+
+Suggested visual sequence:
+
+Stage 1:
+- Display a deep, elegant luxury background.
+- Prefer a very dark black/charcoal background with subtle premium gold lighting.
+- Use subtle animated golden light particles, soft golden dust, or very restrained floating light effects.
+- Avoid excessive visual effects.
+- The design must remain sophisticated and premium.
+
+Stage 2:
+- The BILA logo should gradually appear through a sophisticated fade-in.
+- Use a subtle gold light sweep or soft illumination passing across the logo.
+- The blue gemstone in the logo should remain visually prominent.
+
+Stage 3:
+- Add a subtle cinematic glow around the logo.
+- Use elegant light rays or a very restrained golden shimmer.
+- Do not distort the logo.
+
+Stage 4:
+- The complete BILA logo remains visible briefly.
+
+Stage 5:
+- The splash screen smoothly fades away and reveals the main website.
+
+The animation must be:
+- Smooth
+- Elegant
+- Fast-loading
+- Responsive
+- Mobile-friendly
+- Desktop-friendly
+- Tablet-friendly
+- Accessible
+- Optimized for performance
+
+Avoid:
+- Flashy animations
+- Cheap-looking effects
+- Excessive particles
+- Large video files
+- Heavy libraries unless absolutely necessary
+- Animations that slow down page loading
+
+Prefer CSS animations and lightweight JavaScript where practical.
+
+The splash screen must not negatively affect SEO or website performance.
+
+==================================================
+3. ADMIN CONFIGURATION
+==================================================
+
+Verify the existing BILA plugin admin settings.
+
+The administrator should be able to configure the splash screen from:
+
+WordPress Admin
+→ BILA
+→ General Settings
+
+or the existing appropriate settings location.
+
+Do not create a duplicate settings page if an existing splash configuration already exists.
+
+The admin should be able to configure:
+
+A. Enable/Disable Splash Screen
+- Checkbox/toggle
+- Default: Enabled
+
+B. Splash Logo
+- WordPress Media Library image selector
+- Allow administrator to upload/select the transparent BILA logo
+- Show preview of selected logo
+- Allow changing/removing the logo
+
+C. Animation Duration
+- Allow admin to select or enter duration
+- Recommended default: approximately 3 seconds
+
+D. Animation Style
+If technically practical, provide a small selection such as:
+- Luxury Gold
+- Elegant Fade
+- Cinematic Reveal
+
+However, do not overcomplicate the system unnecessarily.
+
+E. Auto-dismiss
+- Allow admin to configure how long the splash remains visible.
+- Default: 3 seconds.
+
+F. Show on:
+Provide sensible options if compatible with the existing architecture:
+- First visit only
+- Every page load
+- Homepage only
+
+Default:
+- First visit only
+
+If "First visit only" is selected, use a lightweight browser mechanism such as localStorage or cookie to prevent the animation from appearing repeatedly during normal browsing.
+
+The administrator should also have an option to reset/test the splash animation.
+
+==================================================
+4. FRONTEND BEHAVIOUR
+==================================================
+
+The splash animation must:
+
+- Display above all website content.
+- Cover the full viewport.
+- Have a very high z-index.
+- Prevent users from interacting with the page while the splash is active.
+- Automatically transition to the website.
+- Not cause horizontal scrolling.
+- Work correctly on mobile devices.
+- Respect reduced-motion accessibility preferences where possible.
+
+For users who have enabled "Reduce Motion" in their operating system/browser:
+- Reduce or simplify animation.
+- Still display the logo and transition gracefully.
+
+Ensure the splash screen does not remain permanently visible if JavaScript fails.
+
+Implement a safe fallback timeout so the website is always accessible.
+
+==================================================
+5. LOGO RESPONSIVENESS
+==================================================
+
+The logo must scale correctly across:
+
+- Desktop
+- Laptop
+- Tablet
+- Mobile
+
+Recommended behaviour:
+- Use responsive max-width.
+- Keep the logo centered.
+- Preserve aspect ratio.
+- Do not crop the logo.
+- Do not stretch the logo.
+
+Make the logo large enough to be visually impressive but not so large that it dominates smaller mobile screens.
+
+==================================================
+6. EXISTING FUNCTIONALITY
+==================================================
+
+Before modifying anything, inspect and preserve all existing BILA functionality, including but not limited to:
+
+- Gallery
+- Gallery items
+- Gemstones
+- Jewellery
+- New Arrivals
+- Featured items
+- Handmade items
+- Bespoke items
+- Certifications
+- Events & News
+- About Us
+- Homepage settings
+- Contact settings
+- General settings
+- WhatsApp configuration
+- Admin media uploads
+- Existing shortcodes
+- Existing frontend templates
+- Existing Astra theme compatibility
+
+Do not remove existing functionality.
+
+Do not rename database tables unnecessarily.
+
+Do not break existing settings.
+
+Do not create duplicate WordPress menus.
+
+==================================================
+7. DOCUMENTATION
+==================================================
+
+Create comprehensive documentation for the BILA plugin/project.
+
+Create a documentation file in the project, preferably:
+
+DOCUMENTATION.md
+
+The documentation should explain the complete system in a clear, professional manner.
+
+Include:
+
+A. PROJECT OVERVIEW
+- Purpose of the BILA plugin
+- Main features
+- System architecture overview
+
+B. WORDPRESS ADMIN CONFIGURATION
+Explain every BILA admin menu and setting.
+
+Document:
+
+1. BILA Dashboard
+2. Gallery
+3. Add Gallery Item
+4. Certifications
+5. Events & News
+6. Homepage Settings
+7. About Us
+8. Contact Settings
+9. General Settings
+
+For each page explain:
+- Purpose
+- Available fields
+- What each field controls
+- Recommended usage
+- How the content appears on the frontend
+
+C. HOMEPAGE CONFIGURATION
+Explain:
+- Hero headline
+- Hero supporting text
+- Hero background image
+- Gallery-driven homepage sections
+- Featured items
+- New arrivals
+- Gemstones
+- Jewellery
+- Handmade
+- Bespoke
+
+Explain how administrators control which products appear in each section.
+
+D. GALLERY MANAGEMENT
+Explain:
+- How to add a gallery item
+- Image upload
+- Product name
+- Description
+- Category
+- Gemstone/jewellery classification
+- Featured status
+- New Arrival status
+- Handmade status
+- Bespoke status
+- How gallery items appear on the frontend
+
+E. ABOUT US
+Explain:
+- Our Story
+- About image
+- Vision
+- Mission
+- Any other configurable content
+
+F. CERTIFICATIONS
+Explain how to add and manage certifications.
+
+G. EVENTS & NEWS
+Explain how to create and manage events and news.
+
+H. CONTACT SETTINGS
+Explain:
+- Phone number
+- Email address
+- WhatsApp number
+- WhatsApp ordering behaviour
+- Any other contact settings
+
+I. SPLASH SCREEN / ANIMATION
+Document:
+- How to enable/disable it
+- How to upload/select the transparent BILA logo
+- How to change animation settings
+- How to configure duration
+- How first-visit behaviour works
+- How to test the animation
+- How to reset the first-visit state
+- Recommended logo dimensions/file format
+
+J. FRONTEND PAGE CONFIGURATION
+Explain how the following pages are configured and displayed:
+
+- Home
+- About Us
+- Gallery
+- Certifications
+- Events & News
+- Contact
+
+K. TECHNICAL DOCUMENTATION
+Document:
+- Plugin file structure
+- Important PHP classes
+- Important JavaScript files
+- CSS files
+- Database tables
+- WordPress options/settings
+- Shortcodes
+- Hooks/actions
+- AJAX endpoints, if any
+- REST endpoints, if any
+
+L. MAINTENANCE
+Explain how future developers can safely modify the plugin.
+
+==================================================
+8. ADMIN HELP TEXT
+==================================================
+
+Where appropriate, add concise WordPress admin descriptions/help text so that a non-technical administrator can understand each setting.
+
+Do not overload the interface with unnecessary instructions.
+
+Use clear professional language.
+
+==================================================
+9. CODE QUALITY
+==================================================
+
+Follow WordPress development best practices.
+
+Ensure:
+- Proper sanitization
+- Proper escaping
+- Nonce verification where required
+- Capability checks
+- Secure settings handling
+- No unnecessary external dependencies
+- No hardcoded sensitive information
+- No PHP errors
+- No JavaScript console errors
+- No broken frontend layouts
+
+Maintain compatibility with the existing WordPress installation.
+
+==================================================
+10. FINAL VERIFICATION
+==================================================
+
+After implementation:
+
+1. Verify the plugin activates successfully.
+2. Verify the BILA admin menu works.
+3. Verify the General Settings page works.
+4. Verify the transparent logo can be selected from the Media Library.
+5. Verify the logo preview works.
+6. Verify the splash animation displays correctly.
+7. Verify the splash animation can be disabled.
+8. Verify first-visit behaviour works.
+9. Verify the splash does not block the site permanently.
+10. Verify desktop responsiveness.
+11. Verify mobile responsiveness.
+12. Verify reduced-motion behaviour.
+13. Verify no PHP errors.
+14. Verify no JavaScript console errors.
+15. Verify existing Gallery functionality.
+16. Verify existing Homepage Settings.
+17. Verify About Us functionality.
+18. Verify Certifications.
+19. Verify Events & News.
+20. Verify Contact and WhatsApp settings.
+
+IMPORTANT:
+Do not make unnecessary changes to unrelated parts of the project.
+
+Before completing the task, provide me with a concise summary of:
+- Files changed
+- New files created
+- Database/settings changes
+- New admin features
+- Splash animation behaviour
+- Documentation created
+- Any remaining issues or recommended improvements
+
+Most importantly, use the transparent BILA logo that I upload as the actual logo asset for the animation. Do not generate a replacement logo.

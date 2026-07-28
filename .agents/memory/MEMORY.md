@@ -1,0 +1,2 @@
+- [BILA project overview](bila-project.md) — full-stack BILA Gemstones & Jewellery site; React/Vite frontend + Express/PostgreSQL API + WordPress plugin
+- [BILA plugin splash settings](bila-splash-settings.md) — 4 new splash keys in bila_general_settings; allowlisted styles and display modes
